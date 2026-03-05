@@ -411,6 +411,8 @@ class Command(BaseCommand):
             msg = "No uncommitted changes, other than django-simple-deploy work."
             plugin_utils.write_output(msg)
         else:
+            print(f"status_output: {status_output}")
+            print(f"diff_output: {diff_output}")
             self._raise_unclean_error()
 
     def _raise_unclean_error(self):
